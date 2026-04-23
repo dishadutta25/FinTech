@@ -1,0 +1,6 @@
+{
+  "name": "Remix: SplitDash – Real-Time Bill Splitter",
+  "description": "Multi-user bill splitting simulation using BroadcastChannel for real-time tab-to-tab synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
